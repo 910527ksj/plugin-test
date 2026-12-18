@@ -1,0 +1,12 @@
+{
+  "name": "status-team",
+  "owner": { "name": "status-report team" },
+  "description": "상태리포트 팀 공용 하네스",
+  "plugins": [
+    {
+      "name": "status-harness",
+      "source": "./",
+      "description": "팀 규칙과 프로토콜 지식과 조사용 에이전트"
+    }
+  ]
+}
